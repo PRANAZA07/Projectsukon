@@ -1,6 +1,6 @@
 import './style.css'
-import { renderHome } from './home.js'
-import { renderAdmin } from './admin.js'
+import { renderHome } from './pages/home.js'
+import { renderAdmin } from './pages/admin.js'
 
 const app = document.querySelector('#app')
 
